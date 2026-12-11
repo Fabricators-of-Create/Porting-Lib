@@ -108,10 +108,9 @@ public final class QuadTransformers {
 	 * @return A {@link MutableQuadView} transformer that sets the color to the specified value.
 	 */
 	public static RenderContext.QuadTransform applyingColor(int color) {
-		final int fixedColor = toABGR(color);
 		return quad -> {
 			for (int i = 0; i < 4; i++)
-				quad.spriteColor(i, 0, fixedColor);
+				quad.spriteColor(i, 0, color);
 			return true;
 		};
 	}
